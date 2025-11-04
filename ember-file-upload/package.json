@@ -92,15 +92,11 @@
   "peerDependencies": {
     "@ember/test-helpers": "^2.9.3 || ^3.0.3 || ^4.0.4 || ^5.0.0",
     "@glimmer/component": ">=1.1.2",
-    "ember-cli-mirage": "*",
     "ember-modifier": "^3.2.7 || ^4.1.0",
     "miragejs": "*",
     "tracked-built-ins": ">=3.1.1"
   },
   "peerDependenciesMeta": {
-    "ember-cli-mirage": {
-      "optional": true
-    },
     "miragejs": {
       "optional": true
     }
