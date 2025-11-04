@@ -1,0 +1,12 @@
+# Unlabeled Changes
+
+* `ember-file-upload`
+  * [#1028](https://github.com/adopted-ember-addons/ember-file-upload/pull/1028) Upgrade to TypeScript 5.3 in addon package ([@gilest](https://github.com/gilest))
+  * [#881](https://github.com/adopted-ember-addons/ember-file-upload/pull/881) Update @ember/test-helpers ([@gilest](https://github.com/gilest))
+  * [#790](https://github.com/adopted-ember-addons/ember-file-upload/pull/790) Revert `release-it` back to v14 ([@gilest](https://github.com/gilest))
+* Other
+  * [#831](https://github.com/adopted-ember-addons/ember-file-upload/pull/831) Update ember-cli projects from 4.6.0 blueprint ([@gilest](https://github.com/gilest))
+  * [#781](https://github.com/adopted-ember-addons/ember-file-upload/pull/781) fix(deps): upgrade @ember/test-helpers to 2.8.1 ([@gilest](https://github.com/gilest))
+
+
+*Cannot plan release until the above changes are labeled*.
